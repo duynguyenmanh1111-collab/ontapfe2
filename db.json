@@ -1,0 +1,33 @@
+{
+  "users": [],
+  "notes": [
+    {
+      "id": 1,
+      "title": "Học Angular",
+      "content": "Ôn tập component và CRUD",
+      "priority": "high",
+      "duration": 60
+    },
+    {
+      "title": "ffffffa",
+      "content": 9,
+      "duration": 45,
+      "priority": "Low",
+      "id": 2
+    },
+    {
+      "title": "kkkkkk",
+      "content": 9,
+      "duration": 45,
+      "priority": "Medium",
+      "id": 3
+    },
+    {
+      "title": "gggggg",
+      "content": 4,
+      "duration": 44,
+      "priority": "Medium",
+      "id": 4
+    }
+  ]
+}
